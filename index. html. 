@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Anjali 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #804663;
+  background: linear-gradient(
+    135deg, #ffe0ec, #f8dcff, #fff0e5
+  );
+  overflow-x: hidden;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 22px;
+  background: #ffffffd9;
+  border-radius: 28px;
+  box-shadow: 0 12px 40px #ce91b955;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.gift {
+  font-size: 95px;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-12px); }
+}
+
+button {
+  border: none;
+  background: #e88eb5;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:hover {
+  background: #cf6d9a;
+}
+
+.hidden {
+  display: none;
+}
+
+.letter {
+  background: #fff0f6;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 20px;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 5s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div>🌸 💗 🌸</div>
+
+  <section id="welcome">
+    <h1>Hey Baby! 🎀</h1>
+
+    <p>
+      Anjali, someone has made
+      a little surprise just for you.
+    </p>
+
+    <p>Are you ready? 🥹</p>
+
+    <div class="gift" onclick="openGift()">
+      🎁
+    </div>
+
+    <p>Tap your gift, Baby! 💝</p>
+  </section>
+
+  <section id="surprise" class="hidden">
+
+    <h1>Surprise Baby! 💗</h1>
+
+    <p>
+      2–3 years of friendship,
+      countless memories and
+      so many little moments!
+    </p>
+
+    <button onclick="openLetter()">
+      Open Your Letter 💌
+    </button>
+
+    <div id="letter" class="letter hidden">
+
+      <h2>Dear Anjali 🌷</h2>
+
+      <p>
+        Hey Baby!
+        <br><br>
+        I just want to say that
+        you are a very special person.
+        <br><br>
+        Thank you for being a part
+        of my journey for these
+        beautiful years.
+        <br><br>
+        Every laugh, every conversation
+        and every memory matters.
+        <br><br>
+        I hope our friendship
+        always stays this beautiful.
+        <br><br>
+        Keep smiling and stay happy!
+      </p>
+
+      <h2>Forever Besties! 🧸</h2>
+
+      <div>💕 🌸 💕</div>
+
+    </div>
+
+  </section>
+
+</div>
+
+<script>
+
+function openGift() {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("surprise").style.display = "block";
+  createHearts();
+}
+
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+  createHearts();
+}
+
+function createHearts() {
+  for (let i = 0; i < 18; i++) {
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = ["💗", "💕", "🌸", "✨"][
+      Math.floor(Math.random() * 4)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDelay = Math.random() * 2 + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+  }
+}
+
+</script>
+
+</body>
+</html>
