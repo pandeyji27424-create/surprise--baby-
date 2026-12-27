@@ -99,7 +99,7 @@ function makeHeart(){
  document.body.appendChild(h);
  setTimeout(()=>h.remove(),7000);
 }
-setInterval(makeHeart,700);
+setInterval(makeHeart,1000);
 </script>
 </body>
 </html>
