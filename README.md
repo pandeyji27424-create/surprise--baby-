@@ -1,7 +1,5 @@
 # surprise-for u
 open it 
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -77,7 +75,7 @@ Keep smiling, keep shining and always be happy!
 
 With lots of friendship and best wishes babu💗
 
-Your friend ❤️</p> samjh jaoo 
+Your friend ❤️</p>
 
  </section>
 
