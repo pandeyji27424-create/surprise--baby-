@@ -1,5 +1,3 @@
-# surprise-for u
-open it 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -73,10 +71,9 @@ No matter how busy life gets, I hope our friendship always stays this beautiful.
 
 Keep smiling, keep shining and always be happy!
 
-With lots of friendship and best wishes babu💗
+With lots of friendship and best wishes 💗
 
 Your friend ❤️</p>
-
  </section>
 
  <footer>Made with lots of love & friendship 💗</footer>
@@ -93,13 +90,13 @@ function showLetter(){
 function makeHeart(){
  const h=document.createElement("div");
  h.className="heart";
- h.innerText=["💗","💕","🌸","😘"][Math.floor(Math.random()*4)];
+ h.innerText=["💗","💕","🌸","💖"][Math.floor(Math.random()*4)];
  h.style.left=Math.random()*100+"vw";
  h.style.fontSize=(18+Math.random()*20)+"px";
  document.body.appendChild(h);
  setTimeout(()=>h.remove(),7000);
 }
-setInterval(makeHeart,1000);
+setInterval(makeHeart,700);
 </script>
 </body>
 </html>
