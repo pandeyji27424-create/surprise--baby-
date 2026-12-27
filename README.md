@@ -73,7 +73,7 @@ No matter how busy life gets, I hope our friendship always stays this beautiful.
 
 Keep smiling, keep shining and always be happy!
 
-With lots of friendship and best wishes 💗
+With lots of friendship and best wishes babu💗
 
 Your friend ❤️</p>
  </section>
