@@ -1,5 +1,7 @@
 # surprise-for u
-open it
+open it 
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -75,7 +77,8 @@ Keep smiling, keep shining and always be happy!
 
 With lots of friendship and best wishes babu💗
 
-Your friend ❤️</p>
+Your friend ❤️</p> samjh jaoo 
+
  </section>
 
  <footer>Made with lots of love & friendship 💗</footer>
@@ -92,7 +95,7 @@ function showLetter(){
 function makeHeart(){
  const h=document.createElement("div");
  h.className="heart";
- h.innerText=["💗","💕","🌸","💖"][Math.floor(Math.random()*4)];
+ h.innerText=["💗","💕","🌸","💖""😘," ][Math.floor(Math.random()*4)];
  h.style.left=Math.random()*100+"vw";
  h.style.fontSize=(18+Math.random()*20)+"px";
  document.body.appendChild(h);
